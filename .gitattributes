@@ -1,0 +1,10 @@
+# 让 Git 自动判断文本文件
+* text=auto
+
+# Keil 的 C/H 文件统一使用 CRLF（Windows 风格）
+*.c text eol=crlf
+*.h text eol=crlf
+
+# 其他常见文本文件
+*.txt text
+*.md text

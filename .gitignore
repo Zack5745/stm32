@@ -1,0 +1,32 @@
+# ============ Keil MDK-ARM 编译输出 ============
+MDK-ARM/car/*.o
+MDK-ARM/car/*.d
+MDK-ARM/car/*.crf
+MDK-ARM/car/*.dep
+MDK-ARM/car/*.axf
+MDK-ARM/car/*.hex
+MDK-ARM/car/*.htm
+MDK-ARM/car/*.lnp
+MDK-ARM/car/*.map
+MDK-ARM/car/*.sct
+MDK-ARM/car/*.iex
+MDK-ARM/car/*.build_log.htm
+MDK-ARM/car/*.lst
+MDK-ARM/*.dep
+
+# ============ Keil 工程临时文件 ============
+MDK-ARM/*.uvguix.*
+MDK-ARM/*.uvoptx
+MDK-ARM/DebugConfig/
+MDK-ARM/RTE/
+MDK-ARM/EventRecorderStub.scvd
+
+# ============ STM32CubeMX 生成文件 ============
+.mxproject
+
+# ============ 系统文件 ============
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db

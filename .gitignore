@@ -23,6 +23,8 @@ MDK-ARM/EventRecorderStub.scvd
 
 # ============ STM32CubeMX 生成文件 ============
 .mxproject
+#========其他文件===========
+rules.pdf
 
 # ============ 系统文件 ============
 *.swp

@@ -1,0 +1,28 @@
+﻿# vision/requirements.txt — Raspberry Pi 视觉系统依赖
+
+# 核心视觉库
+opencv-python>=4.8.0
+numpy>=1.24.0
+
+# QR码检测 (二选一)
+pyzbar>=0.1.9        # 推荐，支持多QR并行检测
+# opencv-contrib-python 已内置QR检测器作为回退
+
+# 串口通信 (Pi ↔ STM32 通过GPIO UART)
+pyserial>=3.5
+
+# 序列化 (标定数据存储)
+# pickle — Python 内置
+
+# ---- 树莓派专用 (需通过 apt 安装) ----
+# picamera2: sudo apt install python3-picamera2
+# libcamera: sudo apt install -y libcamera-dev
+
+# ---- 可选 ----
+# pytesseract  # OCR识别方块A/B/C标签 (需同时 apt install tesseract-ocr)
+# matplotlib   # 调试可视化
+# imutils      # 图像工具辅助
+
+# ---- 棋盘格标定打印 ----
+# 可用 https://calib.io/pages/camera-calibration-pattern-generator
+# 或 pip install opencv-contrib-python 用自带生成器
